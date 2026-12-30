@@ -1,5 +1,7 @@
 #lang info
 
+(define name "srec")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `srec/` subdirectory.
 (define collection 'multi)
