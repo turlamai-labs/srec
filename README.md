@@ -59,7 +59,7 @@ optional start record.
 
 ## API reference and development
 
-[The Scribble manual](srec/scribblings/srec.scrbl) documents record kinds,
+[The Scribble manual](srec-doc/scribblings/srec.scrbl) documents record kinds,
 parser/serializer contracts, address-width and checksum validation, and
 error conditions. Its examples use `scribble/example`, so a documentation
 build executes them. The [standalone quickstart](srec/examples/quickstart.rkt)

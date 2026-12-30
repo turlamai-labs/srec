@@ -1,6 +1,5 @@
 #lang info
 
-;; Collection-level info: `raco setup` discovers documentation only from the
-;; `scribblings` field of a collection's own info.rkt.
+;; Collection-level info: the manual lives in the separate `srec-doc` collection,
+;; whose own info.rkt registers it with `raco setup`.
 (define collection "srec")
-(define scribblings '(("scribblings/srec.scrbl" ())))
