@@ -35,8 +35,8 @@ jobs:
       - name: Reject checked-in generated Scribble output
         shell: bash
         run: |
-          if git ls-files -- 'srec/doc/**' | grep -q .; then
-            echo "::error::Generated documentation under srec/doc/ must not be committed."
+          if git ls-files -- 'srec-doc/doc/**' | grep -q .; then
+            echo "::error::Generated documentation under srec-doc/doc/ must not be committed."
             exit 1
           fi
       - name: Install package
@@ -46,4 +46,7 @@ jobs:
       - name: Verify documented quickstart
         run: racket srec/examples/quickstart.rkt
       - name: Build Scribble documentation and check package deps
-        run: raco setup --check-pkg-deps -l srec
+        run: raco setup --check-pkg-deps -l srec srec-doc
+      - name: Render the manual from srec-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/srec-doc-render" srec-doc/scribblings/srec.scrbl

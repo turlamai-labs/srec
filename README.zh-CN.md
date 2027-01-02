@@ -43,7 +43,7 @@ raco pkg install srec
 
 ## API 文档与开发
 
-[完整 Scribble 手册](srec/scribblings/srec.scrbl)说明记录类型、解析/
+[完整 Scribble 手册](srec-doc/scribblings/srec.scrbl)说明记录类型、解析/
 序列化契约、地址宽度、校验和与错误语义。`scribble/example` 示例会在
 文档构建时执行。[可运行入门示例](srec/examples/quickstart.rkt)使用合成数据
 检查上文的映像往返和入口地址，不需要真实 ECU 或固件文件。
